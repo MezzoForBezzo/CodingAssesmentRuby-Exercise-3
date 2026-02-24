@@ -7,9 +7,9 @@
 # Only seed cards in development and test environments to avoid unnecessary records in production
 if Rails.env.development? || Rails.env.test?
   Rails.logger.info "Seeding cards..."
-  ::CardConstants::RANKS.each do |rank|
-    ::CardConstants::SUITS.each do |suit|
-      Card.find_or_create_by!(rank: rank, suit: suit)
+  ::CardConstants::SUITS.each do |suit|
+    ::CardConstants::RANKS.each do |rank|
+      Card.find_or_create_by!(suit: suit, rank: rank)
     end
   end
   Rails.logger.info "Finished seeding cards."
