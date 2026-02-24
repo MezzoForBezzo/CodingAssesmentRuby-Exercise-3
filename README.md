@@ -1,25 +1,43 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Exercise 3: Clean green fields project
 
-Things you may want to cover:
+This will asses your
 
-* Ruby version
+- Ability to design solutions
+- Ability to decompose problems
+- Knowledge of clean architecture
+- Knowledge of continuous delivery and devops 
+- Ability to identify constraints and assumptions
+- Awareness of cognitive biases
+- Test driven development skills
 
-* System dependencies
+> **As** an enthusiastic card player and developer
+>
+> **I want to** create a program to play cards against the computer
+>
+> **So that** when I am bored I can play against an intelligent opponent.
 
-* Configuration
 
-* Database creation
+### Constraints
 
-* Database initialization
+Unsure of what UI to build for, or what card game I should code for. We will
+figure that out later. At this stage I know I need a concept of a Deck, Cards
+and the ability to Shuffle them.
 
-* How to run the test suite
+How would you setup your new solution and why?
 
-* Services (job queues, cache servers, search engines, etc.)
+- Show me your initial to do list with some reasoning, for example:
+  - Development environment setup
+  - Scaffold / structure of your solution
+  - What would your delivery pipeline look like
+- Scaffold your solution
+  - See how much you can scaffold out to hand to your future self or another 
+    team member to continue with
 
-* Deployment instructions
+### Architecture Decision Record
 
-* ...
-# CodingAssesmentRuby-Exercise-3
+Document one significant design decision you made, including:
+
+- Alternative approaches you considered and why you chose your approach
+- What you learned or what surprised you during the implementation
