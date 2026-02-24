@@ -10,16 +10,21 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_02_24_125619) do
+ActiveRecord::Schema[8.1].define(version: 2026_02_24_134451) do
   create_table "cards", force: :cascade do |t|
     t.datetime "created_at", null: false
+    t.integer "deck_id"
+    t.integer "position"
     t.string "rank", null: false
     t.string "suit", null: false
     t.datetime "updated_at", null: false
+    t.index ["deck_id"], name: "index_cards_on_deck_id"
   end
 
   create_table "decks", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
   end
+
+  add_foreign_key "cards", "decks"
 end

@@ -5,11 +5,15 @@
 #  id         :integer          not null, primary key
 #  rank       :string           not null
 #  suit       :string           not null
+#  deck_id    :integer          foreign key
+#  position   :integer
 #  created_at :datetime         not null
 #  updated_at :datetime         not null
 class Card < ApplicationRecord
   # Defined in config/initializers/constants.rb
   include CardConstants
+
+  belongs_to :deck, optional: true
 
   # Validate presence and inclusion of rank and suit
   validates :rank, presence: true, inclusion: { in: RANKS }
